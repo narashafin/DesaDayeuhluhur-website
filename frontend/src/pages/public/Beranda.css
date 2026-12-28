@@ -1,0 +1,559 @@
+.home-content {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: clamp(2.25rem, 4.65vw, 4.5rem);
+  padding-top: clamp(2.25rem, 4.65vw, 4.5rem);
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.section-heading h2,
+.statistics h2,
+.potential-banner h2 {
+  font-size: clamp(1.45rem, 2.6vw, 2.4rem);
+  line-height: 1.15;
+}
+
+.article-controls {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.article-controls button {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid #cfdfe4;
+  border-radius: 0.4rem;
+  background: #fff;
+  color: var(--blue);
+  cursor: pointer;
+}
+
+.article-controls button:hover:not(:disabled) {
+  background: var(--brand-background);
+}
+
+.article-controls button:disabled {
+  color: #728a95;
+  opacity: 0.55;
+  cursor: default;
+}
+
+.article-track,
+.article-list {
+  display: grid;
+  gap: clamp(0.75rem, 2.2vw, 1.75rem);
+}
+
+.article-track,
+.potential-categories,
+.stats-articles {
+  list-style: none;
+}
+
+.article-track {
+  grid-auto-flow: column;
+  grid-auto-columns: min(34.5%, 25rem);
+  overflow-x: auto;
+  padding: 0.25rem 0.25rem 0.65rem;
+  margin-inline: -0.25rem;
+  scroll-padding-inline: 0.25rem;
+  scroll-snap-type: x mandatory;
+  scroll-behavior: smooth;
+  overscroll-behavior-x: contain;
+  scrollbar-color: #aac0c9 #f0f5f7;
+  scrollbar-width: thin;
+}
+
+.article-track li {
+  min-width: 0;
+  scroll-snap-align: start;
+}
+
+.all-articles-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  min-height: 2.75rem;
+  margin-top: 0.25rem;
+  color: var(--blue);
+  font-size: 0.925rem;
+  font-weight: 700;
+}
+
+.all-articles-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.article-card,
+.article-card a {
+  height: 100%;
+}
+
+.article-card a {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border: 1px solid #d7e3e7;
+  border-radius: 0.6rem;
+  background: #fff;
+}
+
+.article-card a:hover {
+  border-color: var(--blue);
+}
+
+.article-card a:focus-visible {
+  outline-offset: -3px;
+}
+
+.article-media {
+  display: block;
+  width: 100%;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+
+.article-body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: clamp(0.9rem, 2vw, 1.5rem);
+}
+
+.article-card--text a {
+  min-height: 15rem;
+  background: #f0f5f7;
+}
+
+.article-category {
+  color: var(--blue);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.article-body h2,
+.article-body h3 {
+  margin-block: 0.4rem;
+  font-size: clamp(1.05rem, 1.65vw, 1.45rem);
+}
+
+.article-summary,
+.potential-categories p,
+.potential-directory p {
+  color: #415c68;
+  font-size: 0.925rem;
+  line-height: 1.5;
+}
+
+.article-read {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-top: auto;
+  padding-top: 1rem;
+  color: var(--blue);
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.article-card a:hover .article-read {
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.potential-section {
+  display: grid;
+  gap: clamp(0.85rem, 2.6vw, 1.8rem);
+}
+
+.potential-banner {
+  display: flex;
+  align-items: flex-start;
+  min-height: clamp(10rem, 25vw, 22rem);
+  padding: clamp(1.15rem, 3vw, 2.5rem);
+  border-radius: 1rem;
+  color: #f3ffcf;
+  background: linear-gradient(90deg, #143e50 39%, rgb(20 62 80 / 81%) 44%, transparent 62%),
+    url('/assets/padi-dayeuhluhur.jpg') center 64% / cover;
+}
+
+.potential-banner h2 {
+  max-width: 55%;
+}
+
+.potential-categories {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: clamp(0.75rem, 2vw, 1.5rem);
+}
+
+.potential-categories a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.85rem;
+  height: 100%;
+  min-height: 7rem;
+  padding: clamp(0.9rem, 2vw, 1.6rem);
+  border: 1px solid #e3eccc;
+  border-radius: 0.7rem;
+  background: #f7fdda;
+}
+
+.potential-categories a:hover {
+  border-color: #7d9a63;
+}
+
+.potential-categories h3,
+.potential-directory h3 {
+  font-size: clamp(1rem, 1.65vw, 1.35rem);
+}
+
+.category-arrow {
+  flex: none;
+  color: var(--blue);
+}
+
+.potential-directory {
+  display: flex;
+  align-items: center;
+  gap: clamp(0.75rem, 2.3vw, 2rem);
+  padding: clamp(1rem, 2.3vw, 1.55rem);
+  border-radius: 0.75rem;
+  background: #deeee8;
+}
+
+.directory-count {
+  display: grid;
+  flex: none;
+  text-align: center;
+  color: var(--blue);
+}
+
+.directory-count strong {
+  font-size: clamp(1.55rem, 3vw, 2.6rem);
+  line-height: 1;
+}
+
+.directory-count span {
+  margin-top: 0.25rem;
+  font-size: 0.75rem;
+}
+
+.directory-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.6rem;
+  min-height: 2.75rem;
+  margin-left: auto;
+  padding: 0.65rem 0.9rem;
+  border-radius: 0.55rem;
+  background: #143e50;
+  color: #fff;
+  font-weight: 700;
+  text-align: center;
+}
+
+.directory-link:hover {
+  background: var(--blue);
+}
+
+.directory-link svg {
+  flex: none;
+}
+
+.statistics {
+  scroll-margin-top: var(--nav-height);
+  display: grid;
+  gap: clamp(0.75rem, 1.5vw, 1.25rem);
+  min-width: 0;
+  padding: clamp(0.8rem, 2.3vw, 1.8rem);
+  border-radius: 0.9rem;
+  background: #f1f6fa;
+}
+
+.stats-indicators,
+.stats-dashboard,
+.stats-region,
+.stats-side,
+.stats-details-grid {
+  display: grid;
+  gap: 0.75rem;
+  min-width: 0;
+}
+
+.stats-indicators {
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+}
+
+.statistic-card,
+.stats-panel {
+  min-width: 0;
+  padding: clamp(0.7rem, 1.35vw, 1.05rem);
+  background: #fff;
+  border: 1px solid #dce7ed;
+  border-radius: 0.65rem;
+}
+
+.statistic-card dt {
+  color: #415c68;
+  font-size: 0.825rem;
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+
+.statistic-card dd {
+  margin-top: 0.6rem;
+  color: var(--ink);
+  font-size: clamp(1.25rem, 2.35vw, 2rem);
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+}
+
+.statistic-card small {
+  margin-left: 0.3rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+}
+
+.stats-dashboard {
+  grid-template-columns: minmax(0, 1.9fr) minmax(0, 1fr);
+}
+
+.stats-side {
+  grid-template-rows: auto 1fr;
+}
+
+.stats-details-grid,
+.stats-details {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.stats-panel h3 {
+  margin-bottom: 0.7rem;
+  font-size: 1rem;
+}
+
+.stats-empty {
+  display: grid;
+  place-content: center;
+  min-height: 8rem;
+  padding: 0.85rem;
+  border-radius: 0.45rem;
+  background: #edf4f7;
+  color: #415c68;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+.stats-map {
+  display: grid;
+  width: 100%;
+  min-height: 9rem;
+  aspect-ratio: 2.15;
+  border-radius: 0.45rem;
+  object-fit: contain;
+}
+
+.stats-details {
+  display: grid;
+  gap: 0.65rem;
+  font-size: 0.85rem;
+}
+
+.stats-details dt {
+  color: #415c68;
+}
+
+.stats-details dd {
+  margin-top: 0.2rem;
+  font-weight: 700;
+}
+
+.stats-articles li + li {
+  border-top: 1px solid #e8eff2;
+}
+
+.stats-articles a,
+.stats-all-articles {
+  display: flex;
+  align-items: center;
+  min-height: 2.75rem;
+  padding-block: 0.45rem;
+  font-size: 0.9rem;
+}
+
+.stats-all-articles {
+  justify-content: center;
+  color: var(--blue);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+
+.stats-articles a:hover {
+  color: var(--blue);
+  text-decoration: underline;
+}
+
+.demographic-chart {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+}
+
+.demographic-ring {
+  display: grid;
+  place-items: center;
+  width: 5.5rem;
+  aspect-ratio: 1;
+  border-radius: 50%;
+}
+
+.demographic-ring::after {
+  content: '';
+  width: 56%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #fff;
+}
+
+.demographic-chart dl {
+  flex: 1;
+  font-size: 0.82rem;
+}
+
+.demographic-chart dl > div,
+.demographic-chart dt {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.demographic-chart dl > div {
+  justify-content: space-between;
+  padding-block: 0.2rem;
+}
+
+.demographic-chart dt span {
+  flex: none;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+}
+
+.article-list {
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  margin-top: 1.5rem;
+}
+
+.article-detail {
+  max-width: 48rem;
+  margin: 2rem auto 0;
+}
+
+.article-detail .page-header {
+  padding-top: 0.8rem;
+  margin-bottom: 1.25rem;
+}
+
+.article-detail .article-category {
+  margin-bottom: 0.4rem;
+}
+
+.article-detail img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2;
+  object-fit: cover;
+  border-radius: 0.75rem;
+}
+
+.article-detail > p {
+  margin-top: 1rem;
+  color: #415c68;
+  line-height: 1.7;
+}
+
+.article-controls button:focus-visible,
+.article-track:focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 2px;
+}
+
+@media (max-width: 900px) {
+  .stats-indicators {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 680px) {
+  .article-track {
+    grid-auto-columns: min(84%, 20rem);
+  }
+
+  .potential-banner {
+    background-image: linear-gradient(90deg, #143e50 24%, rgb(20 62 80 / 76%) 46%, transparent 77%),
+      url('/assets/padi-dayeuhluhur.jpg');
+  }
+
+  .potential-categories,
+  .stats-dashboard {
+    grid-template-columns: 1fr;
+  }
+
+  .potential-categories a {
+    min-height: 4.75rem;
+  }
+
+  .potential-directory {
+    display: grid;
+    grid-template-columns: minmax(0, auto) minmax(0, 1fr);
+  }
+
+  .directory-count {
+    max-width: 5.5rem;
+  }
+
+  .directory-link {
+    grid-column: 1 / -1;
+    margin: 0;
+  }
+
+  .stats-indicators {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .stats-side {
+    grid-template-rows: auto;
+  }
+
+  .stats-map {
+    min-height: 8rem;
+  }
+}
+
+@media (max-width: 370px) {
+  .stats-details-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .article-track {
+    scroll-behavior: auto;
+  }
+}
+

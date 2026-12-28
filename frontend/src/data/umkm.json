@@ -1,0 +1,17 @@
+{
+  "kategori": [
+    { "id": "pertanian", "nama": "Pertanian", "deskripsi": "Hasil tani dan olahan pangan." },
+    { "id": "kuliner", "nama": "Kuliner", "deskripsi": "Makanan dan minuman lokal." },
+    { "id": "kerajinan", "nama": "Kerajinan", "deskripsi": "Produk kerajinan dan karya warga." },
+    { "id": "jasa", "nama": "Jasa", "deskripsi": "Layanan yang ditawarkan warga." }
+  ],
+  "usaha": [],
+  "contoh": [
+    { "id": "dapur-rasa-lembur", "nama": "Dapur Rasa Lembur", "kategori": "kuliner", "deskripsi": "Keripik singkong dan kue kering", "wilayah": "RW 01", "caraMembeli": "Pesanan rumahan" },
+    { "id": "tani-sejahtera", "nama": "Tani Sejahtera", "kategori": "pertanian", "deskripsi": "Beras dan hasil panen musiman", "wilayah": "RW 02", "caraMembeli": "Penjualan langsung" },
+    { "id": "anyam-lestari", "nama": "Anyam Lestari", "kategori": "kerajinan", "deskripsi": "Keranjang dan wadah bambu", "wilayah": "RW 03", "caraMembeli": "Pesanan khusus" },
+    { "id": "jahit-mekar", "nama": "Jahit Mekar", "kategori": "jasa", "deskripsi": "Jahit pakaian dan permak", "wilayah": "RW 04", "caraMembeli": "Dengan janji" },
+    { "id": "pawon-sari", "nama": "Pawon Sari", "kategori": "kuliner", "deskripsi": "Katering dan jajanan pasar", "wilayah": "RW 05", "caraMembeli": "Pesanan di muka" },
+    { "id": "kebun-sinar-pagi", "nama": "Kebun Sinar Pagi", "kategori": "pertanian", "deskripsi": "Bibit dan sayuran segar", "wilayah": "RW 06", "caraMembeli": "Penjualan langsung" }
+  ]
+}

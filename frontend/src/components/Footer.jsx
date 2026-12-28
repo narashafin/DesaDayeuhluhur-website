@@ -1,15 +1,15 @@
 export default function Footer() {
   return (
     <footer className="footer">
-      <div className="container" style={{ display: 'flex', justifyContent: 'space-between', flexWrap: 'wrap', gap: '1rem' }}>
+      <div className="container footer-inner">
         <div>
-          <strong>Pemerintah Desa Dayeuhluhur</strong>
-          <p style={{ marginTop: '0.4rem', opacity: 0.85 }}>
+          <strong>Desa Dayeuhluhur</strong>
+          <p>
             Kecamatan Tempuran, Kabupaten Karawang, Jawa Barat.
           </p>
         </div>
-        <div style={{ opacity: 0.85 }}>
-          © 2026 KKN Desa Dayeuhluhur — Portal Resmi Desa
+        <div>
+          © 2026-2027 KKN Desa Dayeuhluhur
         </div>
       </div>
     </footer>
