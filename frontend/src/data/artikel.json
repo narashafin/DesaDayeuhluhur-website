@@ -1,0 +1,44 @@
+[
+  {
+    "slug": "mengenal-desa-dayeuhluhur",
+    "judul": "Mengenal Desa Dayeuhluhur",
+    "kategori": "Profil Desa",
+    "ringkasan": "Kenali lokasi Desa Dayeuhluhur dan informasi yang tersedia di portal desa.",
+    "gambar": "sawah-dayeuhluhur.jpg",
+    "isi": [
+      "Desa Dayeuhluhur berada di Kecamatan Tempuran, Kabupaten Karawang, Jawa Barat.",
+      "Gunakan Beranda untuk menemukan artikel, potensi desa, dan statistik. Menu Pelayanan memuat informasi mengenai layanan administrasi desa."
+    ]
+  },
+  {
+    "slug": "menjelajahi-potensi-desa",
+    "judul": "Menjelajahi Potensi Desa",
+    "kategori": "Potensi & UMKM",
+    "ringkasan": "Temukan kategori usaha lokal yang dapat dijelajahi di direktori UMKM.",
+    "gambar": "padi-dayeuhluhur.jpg",
+    "isi": [
+      "Bagian Potensi & UMKM mengelompokkan usaha berdasarkan kategori agar produk dan layanan lebih mudah ditemukan.",
+      "Buka direktori melalui menu Potensi & UMKM dan pilih kategori yang ingin kamu jelajahi."
+    ]
+  },
+  {
+    "slug": "panduan-pelayanan-desa",
+    "judul": "Panduan Pelayanan Desa",
+    "kategori": "Pelayanan",
+    "ringkasan": "Informasi awal untuk mencari panduan layanan administrasi desa.",
+    "isi": [
+      "Buka menu Pelayanan untuk menemukan bagian informasi kantor desa dan administrasi kependudukan.",
+      "Sebelum mengurus dokumen, pastikan persyaratan dan jam pelayanan melalui kantor desa."
+    ]
+  },
+  {
+    "slug": "membaca-statistik-desa",
+    "judul": "Membaca Statistik Desa",
+    "kategori": "Statistik",
+    "ringkasan": "Lihat ringkasan jenis data yang disajikan di bagian Statistik Desa.",
+    "isi": [
+      "Menu Statistik Desa mengarahkan kamu ke ringkasan data di Beranda. Bagian ini mencakup data penduduk, wilayah, rumah tangga, dan indikator desa.",
+      "Tanda pisah di sebuah indikator menunjukkan bahwa angkanya belum tersedia di portal."
+    ]
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "penduduk": null,
+  "luasWilayahKm2": null,
+  "kepalaKeluarga": null,
+  "balitaStunting": null,
+  "peta": null,
+  "kelompokUmur": [],
+  "lingkungan": {
+    "suhu": null,
+    "kelembapan": null,
+    "curahHujan": null,
+    "musim": null
+  },
+  "infrastruktur": {
+    "jalanDesa": null,
+    "kesehatan": null,
+    "tempatIbadah": null,
+    "jaringanInternet": null
+  }
+}
